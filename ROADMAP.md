@@ -59,6 +59,7 @@ Xong và đã merge → `[x]`.
 - [ ] Sửa icon "+" ở timeline (dùng `<Icon>`)
 - [ ] Sửa đường dẫn tương đối `../` (script.js, header/footer)
 - [ ] Sửa xung đột TripAdvisor link với lightbox ảnh review
+- [x] Link trong bài blog: màu navy, gạch chân, hover đổi sang cam
 - [ ] Thêm `alt` và `loading="lazy"` cho ảnh
 - [x] Trang `/experience`: bấm tên tour mở trong cùng tab (bỏ `target="_blank"`)
 

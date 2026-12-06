@@ -210,6 +210,20 @@ body {
     margin-bottom: 0.5rem;
 }
 
+/* Link trong nội dung bài: xanh navy, gạch chân; hover đổi sang cam.
+   :global vì nội dung bài (MDX) không nằm trong scope của layout.
+   Bỏ qua nút (vd. nút WhatsApp) để giữ style riêng của nút. */
+.markdown-body :global(a:not([class])) {
+    color: var(--ph-navy);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.markdown-body :global(a:not([class]):hover),
+.markdown-body :global(a:not([class]):focus-visible) {
+    color: var(--ph-orange);
+}
+
 /* --- Topic Clusters Box --- */
 .related-posts-section {
     background: var(--bg-light);
