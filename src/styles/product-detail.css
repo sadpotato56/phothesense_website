@@ -939,3 +939,52 @@ a.review-card:hover {
 
 
 
+
+/* ---------- FAQs (hiện sau Reviews) ---------- */
+.faqs {
+  background-color: #FFFCEE;
+  color: #1C4278;
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: white;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 12px;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none; /* Ẩn mũi tên mặc định */
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-icon {
+  flex-shrink: 0;
+  color: var(--ph-orange);
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] .faq-icon {
+  transform: rotate(45deg); /* Dấu + thành dấu x khi mở */
+}
+
+.faq-answer {
+  padding: 0 20px 16px;
+  margin: 0;
+}

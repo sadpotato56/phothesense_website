@@ -21,6 +21,9 @@ Xong và đã merge → `[x]`.
 - [x] Bước 5: Báo lỗi khi `reviewId` / `galleryJsonPath` điền sai (đã có trong schema ở Bước 1)
 - [ ] Bước 6: Xoá code tải dữ liệu cũ không còn dùng
 
+### Trang sản phẩm: FAQs
+- [x] Thêm field `faqs` (câu hỏi thường gặp), hiện sau "What guests are saying", để trống thì ẩn; thêm FAQs cho trang coffee
+
 ### Dữ liệu cần chuẩn hoá (chủ dự án tự làm, tìm thấy ở Bước 2)
 - [ ] `banhmi-reviews.json`, review "James H": 4 ảnh `/picture/review_pic/banhmi_rv2*.jpg` chưa có trong `public/` (một ảnh bị lặp)
 - [ ] `coffee-reviews.json`: cả 2 review để `date` trống

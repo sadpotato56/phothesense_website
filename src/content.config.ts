@@ -36,6 +36,11 @@ const itineraryItem = z.object({
   desc: z.string(),
 });
 
+const faqItem = z.object({
+  question: z.string(),
+  answer: z.string(),
+});
+
 // Điền sai (trỏ tới file không tồn tại) thì báo lỗi.
 const galleryJsonPath = z.preprocess(
   emptyToUndefined,
@@ -84,6 +89,7 @@ const tourSchema = z
     meta_list: z.array(metaItem).optional(),
     highlights: z.array(highlightItem).optional(),
     itinerary: z.array(itineraryItem).optional(),
+    faqs: z.array(faqItem).optional(), // Không bắt buộc, không cảnh báo khi thiếu
     reviewId,
     badge: optionalText,
     ctaButtonText: optionalText,
