@@ -29,12 +29,6 @@ meta_list:
 
 # Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
 faqs:
-  - question: "How long is the workshop?"
-    answer: "About 2.5 relaxed hours."
-  - question: "What language is the workshop in?"
-    answer: "English and Vietnamese."
-  - question: "How big are the groups?"
-    answer: "We keep groups intentionally small for close guidance."
   - question: "Is food included?"
     answer: "Yes. A seasonal Hanoi snack is paired with the coffees."
   - question: "What coffee beans do you use?"
