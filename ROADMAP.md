@@ -14,7 +14,7 @@ Xong và đã merge → `[x]`.
 - [x] Bước 1: Thêm `src/content.config.ts` (chưa trang nào dùng)
 - [x] Bước 2: Chạy build, liệt kê cảnh báo / dữ liệu cần sửa
 - [x] Bước 3: `[slug].astro` đọc dữ liệu từ collection (giao diện giữ nguyên)
-- [ ] Bước 4a: Ẩn section Highlights khi trống
+- [x] Bước 4a: Ẩn section Highlights khi trống (trang coffee đã bỏ Highlights)
 - [ ] Bước 4b: Ẩn section Itinerary khi trống
 - [ ] Bước 4c: Ẩn section Reviews khi trống
 - [ ] Bước 4d: Ẩn gallery khi trống
