@@ -34,6 +34,11 @@ const {
 } = Astro.props;
 
 const calConfig = '{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}';
+
+// Tầng 2: render trước slot highlights; rỗng thì ẩn cả section
+const highlightsHtml = Astro.slots.has('highlights')
+  ? (await Astro.slots.render('highlights')).trim()
+  : '';
 ---
 
 <Layout title={title} headerType="subpage">
@@ -100,14 +105,17 @@ const calConfig = '{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}';
     </div>
   </section>
 
-  <section class="highlights py-5 text-center">
-    <div class="container">
-      <h2 class="section-title mb-4">Highlights</h2>
-      <div class="row g-3">
-        <slot name="highlights" />
+  {/* Tầng 2: tour không có highlights thì ẩn cả section */}
+  {highlightsHtml && (
+    <section class="highlights py-5 text-center">
+      <div class="container">
+        <h2 class="section-title mb-4">Highlights</h2>
+        <div class="row g-3">
+          <Fragment set:html={highlightsHtml} />
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  )}
 
   <section class="reviews py-5">
     <div class="container">

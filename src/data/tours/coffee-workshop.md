@@ -27,23 +27,6 @@ meta_list:
   - { icon: "fa6-solid:rotate-left", text: "Free cancellation up to 24 hours in advance" }
 
 
-# Danh sách nổi bật (slot="highlights")
-highlights:
-  - title: "Heritage & Local Atmosphere"
-    icon: "fa6-solid:palette"
-    desc: "Experience coffee in a private, art-filled space where traditional culture and daily life naturally coexist."
-  - title: "Full Sensory, Hands-on Experience"
-    icon: "fa6-solid:seedling"
-    desc: "Touch, smell, and taste freshly ground beans while mastering techniques passed down through generations."
-  - title: "Time-Tested Family Recipes"
-    icon: "fa6-solid:map-location-dot"
-    desc: "Learn from Old Quarter locals raised with Hanoi’s coffee culture, using recipes shaped by generations."
-  - title: "Personalized Brewing"
-    icon: "fa6-solid:sliders"
-    desc: "Every step is explained clearly; each cup is adjusted to your personal taste while keeping its traditional balance."
-  - title: "Specialty Bean Discovery"
-    icon: "fa6-solid:leaf"
-    desc: "Taste and discover carefully collected Vietnamese specialty beans and learn to taste like a local."
 # Lịch trình (Tour này không có timeline nên để rỗng hoặc xóa đi cũng được) lịch trình đang là lịch trình mẫu của Knife Workshop
 itinerary:
   - title: "The Heritage Welcome"
