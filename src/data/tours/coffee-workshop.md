@@ -27,6 +27,15 @@ meta_list:
   - { icon: "fa6-solid:rotate-left", text: "Free cancellation up to 24 hours in advance" }
 
 
+# Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
+faqs:
+  - question: "Is food included?"
+    answer: "Yes. A seasonal Hanoi snack is paired with the coffees."
+  - question: "What coffee beans do you use?"
+    answer: "We use both Arabica and Robusta beans."
+  - question: "Do you have vegan or lactose-free options?"
+    answer: "Yes. We can accommodate vegan and lactose-intolerant guests."
+
 # Lịch trình (Tour này không có timeline nên để rỗng hoặc xóa đi cũng được) lịch trình đang là lịch trình mẫu của Knife Workshop
 itinerary:
   - title: "The Heritage Welcome"

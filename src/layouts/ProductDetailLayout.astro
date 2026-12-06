@@ -39,6 +39,11 @@ const calConfig = '{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}';
 const highlightsHtml = Astro.slots.has('highlights')
   ? (await Astro.slots.render('highlights')).trim()
   : '';
+
+// FAQs: không có câu hỏi nào thì ẩn cả section
+const faqsHtml = Astro.slots.has('faqs')
+  ? (await Astro.slots.render('faqs')).trim()
+  : '';
 ---
 
 <Layout title={title} headerType="subpage">
@@ -123,6 +128,17 @@ const highlightsHtml = Astro.slots.has('highlights')
       <slot name="reviews" />
     </div>
   </section>
+
+  {faqsHtml && (
+    <section class="faqs py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-4">FAQs</h2>
+        <div class="faq-list">
+          <Fragment set:html={faqsHtml} />
+        </div>
+      </div>
+    </section>
+  )}
 
   <div id="simpleReviewLightbox" class="custom-lightbox">
     <span class="close-lb">&times;</span>
