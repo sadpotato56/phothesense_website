@@ -83,7 +83,8 @@ Xong và đã merge → `[x]`.
 - [x] Trang tổng hợp `/workshops-in-hanoi`
 - [x] Bài blog "Hanoi Itinerary: 1, 2 or 3 Days"
 - [x] Knife workshop: trẻ em từ 8 tuổi trở lên tham gia được (FAQ "Is it kid-friendly?")
-- [x] Gắn link Google Maps (5 sao) vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
+- [x] Gắn 6 link Google Maps của PhotheSense vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
+- [ ] Gắn link Google Maps riêng cho từng tour (chờ chủ dự án cho biết link nào là tour nào)
 - [ ] Chủ dự án bổ sung câu trả lời FAQ còn thiếu (ghi `CẦN BỔ SUNG` trong từng file tour), ví dụ: cách đến làng Đa Sỹ, độ tuổi trẻ em
 - [ ] Gắn link tới `/workshops-in-hanoi` từ menu hoặc trang chủ (cần chốt vị trí)
 - [ ] Gửi `sitemap-index.xml` lên Google Search Console và Bing Webmaster Tools
