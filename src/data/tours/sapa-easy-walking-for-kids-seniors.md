@@ -6,7 +6,7 @@ type: "walking-tour"  # Để lọc (workshop, city-tour, walking-tour)
 badge: "Authentic"    # Nhãn dán trên ảnh
 productTitle: "Love & Silver Waterfall – Heaven Gate – Rice Fields"
 productSubtitle: "An easy walking journey for all ages through Sapa's majestic waterfalls, the highest pass in Vietnam, and authentic ethnic villages."
-price: "₫2,575,000"   # Giá giả định
+price: "₫2,575,000"
 galleryJsonPath: "/picture/sapa/sapa-easy-walking-for-kids-seniors/gallery.json"
 calLink: "phothesense/sapa-wonderful-experience"
 calNamespace: "sapa-wonderful-experience"
@@ -23,6 +23,21 @@ meta_list:
   - { icon: "fa6-solid:users", text: "Flexible for families, kids & seniors" }
   - { icon: "fa6-solid:language", text: "Guide: English, Vietnamese" }
   - { icon: "fa6-solid:clock-rotate-left", text: "Free cancellation up to 24 hours in advance" }
+
+# Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
+faqs:
+  - question: "Is it kid-friendly?"
+    answer: "Yes. The route is designed to be flexible for families, kids and seniors."
+  - question: "How much walking is there?"
+    answer: "About 4–6 km of easy walking."
+  - question: "How long is the tour?"
+    answer: "About 6–7 hours. Pickup from your hotel in Sapa is at 8:30 AM and you return to Sapa at around 15:00–16:00."
+  - question: "Where does the tour go?"
+    answer: "Love Waterfall, Silver Waterfall, Heaven Gate (the highest pass in Vietnam), and the Giang Cha and Ta Phin villages."
+  - question: "Is the herbal bath included?"
+    answer: "No. The traditional herbal bath in Ta Phin is optional and self-paid."
+  - question: "Can I cancel?"
+    answer: "Yes. Free cancellation up to 24 hours in advance."
 
 # Danh sách nổi bật (Highlights)
 highlights:

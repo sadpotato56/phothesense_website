@@ -29,6 +29,8 @@ meta_list:
 
 # Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
 faqs:
+  - question: "Where is the coffee workshop?"
+    answer: "We have two locations in Hanoi: Vietnamese Coffee Workshop - PTS, 76 P. Hàng Gai in Hanoi Old Quarter (Hoàn Kiếm), and Bich cafe, 34 P. Cầu Đất, Hồng Hà, Hà Nội. If you prefer one of them, tell us when you book. Otherwise, we choose the location and let you know."
   - question: "Is food included?"
     answer: "Yes. A seasonal Hanoi snack is paired with the coffees."
   - question: "What coffee beans do you use?"

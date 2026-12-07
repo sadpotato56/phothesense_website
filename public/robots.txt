@@ -1,0 +1,46 @@
+# robots.txt — PhotheSense
+# Cho phép mọi công cụ tìm kiếm và trợ lý AI đọc toàn bộ trang web.
+
+# Mặc định: tất cả bot
+User-agent: *
+Allow: /
+
+# Google (Search, AI Overviews) và Google-Extended (Gemini)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Bing (ChatGPT search và Copilot dùng chỉ mục Bing)
+User-agent: Bingbot
+Allow: /
+
+# OpenAI (ChatGPT)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+Sitemap: https://phothesense.com/sitemap-index.xml

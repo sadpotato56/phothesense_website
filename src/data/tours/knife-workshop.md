@@ -25,6 +25,27 @@ meta_list:
   - { icon: "fa6-solid:language", text: "Guide & host: English, Vietnamese" }
   - { icon: "fa6-solid:clock-rotate-left", text: "Free cancellation up to 24 hours in advance" }
 
+# Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
+# CẦN BỔ SUNG (chủ dự án): "How do I get to Da Sy village?" (có đưa đón không, đi bao lâu từ phố cổ),
+# "Is it safe for beginners?" — chưa có thông tin trong file, chưa viết.
+faqs:
+  - question: "How long is the knife making workshop?"
+    answer: "About 2–3 hours."
+  - question: "Where is the workshop?"
+    answer: "In Da Sy, a centuries-old blacksmith village in Hanoi that dates back to the 16th–17th century. We have two workshop locations in the village: Knife Making Workshop PTS, 232 Tổ 5 Đa Sỹ, Kiến Hưng, Hà Nội, and Knife Making Class PTS, 176 Tổ 2, Kiến Hưng, Hà Nội. If you prefer one of them, tell us when you book. Otherwise, we choose the location and let you know."
+  - question: "Who will teach me?"
+    answer: "You work side by side with the village's only female master artisan, who has spent over 44 years at the forge, together with your local guide."
+  - question: "Do I take the knife home?"
+    answer: "Yes. You heat, hammer, sharpen and fit a handle to your own knife, and you take it home. Engraving your name on the blade is optional."
+  - question: "Is it a private or group workshop?"
+    answer: "It runs as a private or small group workshop."
+  - question: "Is it kid-friendly?"
+    answer: "Yes. Children aged 8 and above can join the workshop."
+  - question: "What language is the workshop in?"
+    answer: "Your guide and host speak English and Vietnamese."
+  - question: "Can I cancel?"
+    answer: "Yes. Free cancellation up to 24 hours in advance."
+
 # Danh sách nổi bật (Highlights) - Đã đổi sang icon cũ
 highlights:
   - title: "Centuries-Old Blacksmith Village"

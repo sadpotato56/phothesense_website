@@ -27,7 +27,7 @@ Xong và đã merge → `[x]`.
 ### Dữ liệu cần chuẩn hoá (chủ dự án tự làm, tìm thấy ở Bước 2)
 - [ ] `banhmi-reviews.json`, review "James H": 4 ảnh `/picture/review_pic/banhmi_rv2*.jpg` chưa có trong `public/` (một ảnh bị lặp)
 - [ ] `coffee-reviews.json`: cả 2 review để `date` trống
-- [ ] `sapa-easy-walking-for-kids-seniors.md`: `price` đang ghi "Giá giả định", cần giá thật
+- [x] `sapa-easy-walking-for-kids-seniors.md`: giá ₫2,575,000 đã được chủ dự án xác nhận là giá thật
 - [ ] `coffee-workshop.md`: chú thích cũ ở `itinerary` ghi "lịch trình mẫu của Knife Workshop" (nội dung thật đã đúng)
 - [ ] `coffee-workshop.md`: dòng `meta_list` có icon địa điểm không có chữ "Location:", nên thẻ ở trang danh sách không hiện địa danh cụ thể
 - [x] Trang danh sách có nút lọc "Ninh Binh" nhưng chưa có tour nào ở Ninh Bình (đã thêm tour `ninh-binh-slow-escape`)
@@ -75,6 +75,23 @@ Xong và đã merge → `[x]`.
 - [x] Nút to "Add PhotheSense on Google" (Preferred Source, deeplink) ở cuối mỗi bài blog, thay khung email chưa hoạt động
 - [x] Sửa URL trong schema (JSON-LD) từ `phothesense.github.io` thành `phothesense.com`
 - [ ] Theo dõi lượt "Preferred source selections" trong Search Console
+
+### AI search (để ChatGPT, Perplexity, Gemini, Claude tìm thấy PhotheSense)
+- [x] Bật sitemap (`@astrojs/sitemap`) và thêm `public/robots.txt` cho phép bot của Google, Bing, OpenAI, Perplexity, Anthropic
+- [x] Dữ liệu có cấu trúc (JSON-LD) cho mỗi trang tour: giá, thời lượng, địa điểm, rating, FAQ
+- [x] Thêm FAQs cho các tour còn lại (chỉ dùng thông tin có trong file tour)
+- [x] Trang tổng hợp `/workshops-in-hanoi`
+- [x] Bài blog "Hanoi Itinerary: 1, 2 or 3 Days"
+- [x] Knife workshop: trẻ em từ 8 tuổi trở lên tham gia được (FAQ "Is it kid-friendly?")
+- [x] Gắn link Google Maps (5 sao) vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
+- [x] FAQ: khách muốn điểm nào thì báo khi đặt, không thì PhotheSense chọn và báo lại
+- [x] Gắn thêm 3 link Google Maps doanh nghiệp vào JSON-LD; bỏ 2 link địa chỉ quản lý nội bộ (`sXRYFJL1ow5iKJAP9`, `2HHHF8uHRDck6NEw5`) theo xác nhận của chủ dự án
+- [x] FAQ "Where is…?": thêm địa chỉ 2 điểm Coffee Workshop (76 Hàng Gai, Bich cafe 34 Cầu Đất) và 2 điểm Knife Workshop (232 Tổ 5 Đa Sỹ, 176 Tổ 2 Kiến Hưng)
+- [ ] Gắn link Google Maps riêng cho từng địa điểm (chờ chủ dự án cho biết link nào là địa điểm nào)
+- [ ] Chủ dự án bổ sung câu trả lời FAQ còn thiếu (ghi `CẦN BỔ SUNG` trong từng file tour), ví dụ: cách đến làng Đa Sỹ, độ tuổi trẻ em
+- [ ] Gắn link tới `/workshops-in-hanoi` từ menu hoặc trang chủ (cần chốt vị trí)
+- [ ] Gửi `sitemap-index.xml` lên Google Search Console và Bing Webmaster Tools
+- [ ] Ngoài website: Google Business Profile, review TripAdvisor/Google, đăng tour lên Viator/GetYourGuide/Airbnb
 
 ## Giai đoạn 6 — Giao diện (bàn sau)
 - [ ] Brainstorm thay đổi giao diện

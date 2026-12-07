@@ -21,6 +21,18 @@ meta_list:
   - { icon: "fa6-solid:water", text: "Kayaking or bamboo boat included" }
   - { icon: "fa6-solid:language", text: "Guide: English, Vietnamese" }
 
+# Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
+# CẦN BỔ SUNG (chủ dự án): đón ở đâu, giá theo người hay cabin, chính sách huỷ — chưa chốt, chưa viết.
+faqs:
+  - question: "How long is the cruise?"
+    answer: "2 days and 1 night, with the night spent anchored in Ha Long Bay."
+  - question: "Is kayaking included?"
+    answer: "Yes. Kayaking or a bamboo boat ride is included."
+  - question: "What will we see?"
+    answer: "Limestone islets and hidden lagoons, a cave inside the karst, and a viewpoint over the bay. A seafood lunch is served on deck."
+  - question: "What language is the guide?"
+    answer: "English and Vietnamese."
+
 highlights:
   - title: "Paddle Between the Islets"
     icon: "fa6-solid:water"

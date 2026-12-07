@@ -21,6 +21,22 @@ meta_list:
   - { icon: "fa6-solid:language", text: "Guide: English, Vietnamese" }
   - { icon: "fa6-solid:clock-rotate-left", text: "Free cancellation up to 24 hours in advance" }
 
+# Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
+# CẦN BỔ SUNG (chủ dự án): bữa trưa đã gồm trong giá chưa, vé tham quan, trẻ em — chưa có thông tin trong file, chưa viết.
+faqs:
+  - question: "What time does the tour start and finish?"
+    answer: "Pickup is at 7:30 AM in Hanoi Old Quarter, and you arrive back in Hanoi around 7 PM."
+  - question: "Where does the tour go?"
+    answer: "Tam Coc (bamboo boat ride), Van Lam embroidery village and the Mua Cave viewpoint in Ninh Binh."
+  - question: "How hard is the cycling?"
+    answer: "Easy: 5–8 km on flat village roads."
+  - question: "Do I have to climb Mua Cave?"
+    answer: "No, it is optional. The climb is about 500 steps."
+  - question: "What language is the guide?"
+    answer: "English and Vietnamese."
+  - question: "Can I cancel?"
+    answer: "Yes. Free cancellation up to 24 hours in advance."
+
 highlights:
   - title: "River Under the Cliffs"
     icon: "fa6-solid:water"

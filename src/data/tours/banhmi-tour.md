@@ -32,6 +32,22 @@ meta_list:
   - icon: "fa6-solid:rotate-left"
     text: "Free cancellation up to 24 hours in advance"
 
+# Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
+# CẦN BỔ SUNG (chủ dự án): giờ bắt đầu, điểm hẹn chính xác, món chay — chưa có thông tin trong file, chưa viết.
+faqs:
+  - question: "How long is the Banh Mi tour?"
+    answer: "About 3 – 3.5 hours."
+  - question: "Where does the tour go?"
+    answer: "Hanoi Old Quarter and Dong Xuan Market, ending at a hidden rooftop cafe overlooking Hoan Kiem Lake."
+  - question: "What is included?"
+    answer: "5 Banh Mi tastings, 1 signature drink and a local guide."
+  - question: "How big is the group?"
+    answer: "Small groups of maximum 8 people."
+  - question: "What language is the tour in?"
+    answer: "English and Vietnamese."
+  - question: "Can I cancel?"
+    answer: "Yes. Free cancellation up to 24 hours in advance."
+
 # Danh sách nổi bật (slot="highlights")
 highlights:
   - title: "The 'Ghost Cart' Chase"

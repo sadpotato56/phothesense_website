@@ -19,6 +19,9 @@ interface Props {
   calNamespace: string; // Ví dụ: "coffeeworkshop"
   ctaButtonText?: string; // Mặc định là "Check availability" hoặc "Book..."
   ctaButtonTextMobile?: string; // Nút trên thanh sticky (mobile)
+
+  // --- Dữ liệu có cấu trúc (JSON-LD) cho Google & trợ lý AI ---
+  jsonLd?: object;
 }
 
 const { 
@@ -31,6 +34,7 @@ const {
   calNamespace,
   ctaButtonText = "Check Availability",
   ctaButtonTextMobile = "Check Availability",
+  jsonLd,
 } = Astro.props;
 
 const calConfig = '{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}';
@@ -46,7 +50,8 @@ const faqsHtml = Astro.slots.has('faqs')
   : '';
 ---
 
-<Layout title={title} headerType="subpage">
+<Layout title={title} description={productSubtitle} headerType="subpage">
+  {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   <div id="header-placeholder" data-base-path="../"></div>
 
   <section class="container py-1 about">

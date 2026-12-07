@@ -1,0 +1,205 @@
+---
+// Trang tổng hợp: trả lời câu hỏi "Workshop in Hanoi / Workshop in Vietnam".
+// Toàn bộ thông tin workshop (tên, giá, thời lượng, địa điểm) lấy từ src/data/tours/*.md.
+// Thêm tour mới có location "hanoi" + type "workshop" thì trang tự cập nhật.
+import { Icon } from 'astro-icon/components';
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import WhatsAppCTA from '../components/WhatsAppCTA.astro';
+import { getDuration, getLocationText } from '../utils/tourInfo';
+import '../styles/product.css';
+
+const allTours = await getCollection('tours');
+const hanoiTours = allTours.filter((t) => t.data.location === 'hanoi');
+const workshops = hanoiTours.filter((t) => t.data.type === 'workshop');
+const otherHanoi = hanoiTours.filter((t) => t.data.type !== 'workshop');
+
+const site = Astro.site ?? Astro.url;
+const pageUrl = new URL(Astro.url.pathname, site).href;
+const tourUrl = (id: string) => new URL(`/experience/${id}/`, site).href;
+
+// Gom thông tin cho bảng so sánh và FAQ
+const rows = workshops.map((t) => ({
+  id: t.id,
+  name: t.data.productTitle,
+  duration: getDuration(t),
+  location: getLocationText(t),
+  price: t.data.price,
+}));
+
+const names = rows.map((r) => r.name);
+const durations = rows.filter((r) => r.duration).map((r) => `${r.name}: ${r.duration}`);
+const prices = rows.map((r) => `${r.name}: ${r.price} per person`);
+
+// FAQ: câu trả lời tạo từ dữ liệu tour, không viết cứng số liệu
+const faqs = [
+  {
+    question: 'What hands-on workshops can I do in Hanoi?',
+    answer: `PhotheSense runs ${rows.length} workshops in Hanoi: ${names.join('; ')}.`,
+  },
+  durations.length > 0 && {
+    question: 'How long does a workshop in Hanoi take?',
+    answer: `${durations.join('. ')}.`,
+  },
+  {
+    question: 'How much does a workshop in Hanoi cost?',
+    answer: `${prices.join('. ')}.`,
+  },
+  {
+    question: 'How do I book a workshop?',
+    answer: 'Open the workshop page and press the booking button to choose a date online. If you have questions first, message us on WhatsApp and a local host will reply.',
+  },
+].filter(Boolean) as { question: string; answer: string }[];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ItemList',
+      '@id': `${pageUrl}#workshops`,
+      name: 'Hands-on Workshops in Hanoi, Vietnam',
+      itemListElement: rows.map((r, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: r.name,
+        url: tourUrl(r.id),
+      })),
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${pageUrl}#faq`,
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.answer },
+      })),
+    },
+  ],
+};
+
+const title = 'Hands-on Workshops in Hanoi, Vietnam | PhotheSense';
+const description = `Hands-on workshops in Hanoi with local artisans: ${names.join(', ')}. Durations, prices and how to book.`;
+---
+
+<Layout title={title} description={description} headerType="subpage">
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <main class="product-archive">
+    <div class="container py-4">
+      <header class="mb-4">
+        <h1>Hands-on Workshops in Hanoi, Vietnam</h1>
+        <p class="lead">
+          Looking for a workshop in Hanoi? These are small, hands-on sessions with local
+          artisans and hosts, where you make something yourself and take the story home.
+        </p>
+      </header>
+
+      {/* Bảng so sánh nhanh: AI và khách đều đọc được ngay */}
+      <section class="mb-5">
+        <h2 class="h4 mb-3">At a glance</h2>
+        <div class="table-responsive">
+          <table class="table table-striped align-middle">
+            <thead>
+              <tr>
+                <th scope="col">Workshop</th>
+                <th scope="col">Duration</th>
+                <th scope="col">Where</th>
+                <th scope="col">Price (per person)</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((r) => (
+                <tr>
+                  <td><a href={`/experience/${r.id}`}>{r.name}</a></td>
+                  <td>{r.duration ?? '—'}</td>
+                  <td>{r.location ?? 'Hanoi'}</td>
+                  <td>{r.price}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* Chi tiết từng workshop */}
+      <section class="mb-5">
+        <h2 class="h4 mb-3">Workshops</h2>
+        <div class="row">
+          {workshops.map((t) => (
+            <div class="col-md-6 mb-4">
+              <article class="product-card premium-card h-100">
+                {t.data.thumbnail && (
+                  <div class="card-img-wrapper">
+                    {t.data.badge && <span class="badge-tag">{t.data.badge}</span>}
+                    <img src={t.data.thumbnail} alt={t.data.productTitle} loading="lazy" style="object-fit: cover;" />
+                  </div>
+                )}
+                <div class="card-body">
+                  <h3 class="card-title">
+                    <a href={`/experience/${t.id}`} class="main-link">{t.data.productTitle}</a>
+                  </h3>
+                  {t.data.productSubtitle && <p>{t.data.productSubtitle}</p>}
+                  <ul class="list-unstyled mb-3">
+                    {(t.data.meta_list ?? []).map((m) => (
+                      <li class="d-flex align-items-center mb-1">
+                        <Icon name={m.icon} class="me-2 text-danger" width="16" height="16" />
+                        <span>{m.text}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <div class="card-footer-info">
+                    <span class="duration">
+                      <Icon name="fa6-solid:clock" />
+                      {getDuration(t) ?? ''}
+                    </span>
+                    <div class="price-block">
+                      <span class="label">From</span>
+                      <span class="amount">{t.data.price}</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Trải nghiệm khác ở Hà Nội (không phải workshop) */}
+      {otherHanoi.length > 0 && (
+        <section class="mb-5">
+          <h2 class="h4 mb-3">More local experiences in Hanoi</h2>
+          <ul>
+            {otherHanoi.map((t) => (
+              <li class="mb-2">
+                <a href={`/experience/${t.id}`}>{t.data.productTitle}</a>
+                {getDuration(t) && <span> · {getDuration(t)}</span>}
+                <span> · {t.data.price}</span>
+              </li>
+            ))}
+          </ul>
+          <p>
+            Planning a few days in the city? Read our
+            <a href="/blog/hanoi-itinerary-1-2-3-days">Hanoi itinerary for 1, 2 or 3 days</a>.
+          </p>
+        </section>
+      )}
+
+      <section class="mb-5">
+        <h2 class="h4 mb-3">Frequently asked questions</h2>
+        {faqs.map((f) => (
+          <div class="mb-3">
+            <h3 class="h6 mb-1">{f.question}</h3>
+            <p class="mb-0">{f.answer}</p>
+          </div>
+        ))}
+      </section>
+
+      <WhatsAppCTA
+        message="Hi PhotheSense! I'm planning a trip to Hanoi and would like to join a workshop. Can you help me choose?"
+        title="Not sure which workshop to choose?"
+        text="Tell us your dates and interests, and a local host will reply personally."
+        buttonText="Ask us on WhatsApp"
+      />
+    </div>
+  </main>
+</Layout>
