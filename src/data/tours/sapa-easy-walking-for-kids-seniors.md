@@ -6,7 +6,7 @@ type: "walking-tour"  # Để lọc (workshop, city-tour, walking-tour)
 badge: "Authentic"    # Nhãn dán trên ảnh
 productTitle: "Love & Silver Waterfall – Heaven Gate – Rice Fields"
 productSubtitle: "An easy walking journey for all ages through Sapa's majestic waterfalls, the highest pass in Vietnam, and authentic ethnic villages."
-price: "₫2,575,000"   # Giá giả định
+price: "₫2,575,000"
 galleryJsonPath: "/picture/sapa/sapa-easy-walking-for-kids-seniors/gallery.json"
 calLink: "phothesense/sapa-wonderful-experience"
 calNamespace: "sapa-wonderful-experience"

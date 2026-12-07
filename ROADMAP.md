@@ -27,7 +27,7 @@ Xong và đã merge → `[x]`.
 ### Dữ liệu cần chuẩn hoá (chủ dự án tự làm, tìm thấy ở Bước 2)
 - [ ] `banhmi-reviews.json`, review "James H": 4 ảnh `/picture/review_pic/banhmi_rv2*.jpg` chưa có trong `public/` (một ảnh bị lặp)
 - [ ] `coffee-reviews.json`: cả 2 review để `date` trống
-- [ ] `sapa-easy-walking-for-kids-seniors.md`: `price` đang ghi "Giá giả định", cần giá thật
+- [x] `sapa-easy-walking-for-kids-seniors.md`: giá ₫2,575,000 đã được chủ dự án xác nhận là giá thật
 - [ ] `coffee-workshop.md`: chú thích cũ ở `itinerary` ghi "lịch trình mẫu của Knife Workshop" (nội dung thật đã đúng)
 - [ ] `coffee-workshop.md`: dòng `meta_list` có icon địa điểm không có chữ "Location:", nên thẻ ở trang danh sách không hiện địa danh cụ thể
 - [x] Trang danh sách có nút lọc "Ninh Binh" nhưng chưa có tour nào ở Ninh Bình (đã thêm tour `ninh-binh-slow-escape`)
@@ -82,6 +82,8 @@ Xong và đã merge → `[x]`.
 - [x] Thêm FAQs cho các tour còn lại (chỉ dùng thông tin có trong file tour)
 - [x] Trang tổng hợp `/workshops-in-hanoi`
 - [x] Bài blog "Hanoi Itinerary: 1, 2 or 3 Days"
+- [x] Knife workshop: trẻ em từ 8 tuổi trở lên tham gia được (FAQ "Is it kid-friendly?")
+- [x] Gắn link Google Maps (5 sao) vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
 - [ ] Chủ dự án bổ sung câu trả lời FAQ còn thiếu (ghi `CẦN BỔ SUNG` trong từng file tour), ví dụ: cách đến làng Đa Sỹ, độ tuổi trẻ em
 - [ ] Gắn link tới `/workshops-in-hanoi` từ menu hoặc trang chủ (cần chốt vị trí)
 - [ ] Gửi `sitemap-index.xml` lên Google Search Console và Bing Webmaster Tools

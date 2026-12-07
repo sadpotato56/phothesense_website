@@ -27,7 +27,7 @@ meta_list:
 
 # Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
 # CẦN BỔ SUNG (chủ dự án): "How do I get to Da Sy village?" (có đưa đón không, đi bao lâu từ phố cổ),
-# "Is it kid-friendly?" (độ tuổi tối thiểu), "Is it safe for beginners?" — chưa có thông tin trong file, chưa viết.
+# "Is it safe for beginners?" — chưa có thông tin trong file, chưa viết.
 faqs:
   - question: "How long is the knife making workshop?"
     answer: "About 2–3 hours."
@@ -39,6 +39,8 @@ faqs:
     answer: "Yes. You heat, hammer, sharpen and fit a handle to your own knife, and you take it home. Engraving your name on the blade is optional."
   - question: "Is it a private or group workshop?"
     answer: "It runs as a private or small group workshop."
+  - question: "Is it kid-friendly?"
+    answer: "Yes. Children aged 8 and above can join the workshop."
   - question: "What language is the workshop in?"
     answer: "Your guide and host speak English and Vietnamese."
   - question: "Can I cancel?"
