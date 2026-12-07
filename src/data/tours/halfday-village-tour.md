@@ -32,6 +32,22 @@ meta_list:
   - icon: "fa6-solid:rotate-left"
     text: "Free cancellation up to 24 hours in advance"
 
+# Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
+# CẦN BỔ SUNG (chủ dự án): giờ đón, đón ở đâu, có hợp với trẻ em không — chưa có thông tin trong file, chưa viết.
+faqs:
+  - question: "How long is the tour?"
+    answer: "About 6 hours, departing from and returning to Hanoi."
+  - question: "Where does the tour go?"
+    answer: "The Hanoi countryside: a conical hat village and the incense village of Quang Phu Cau, with its famous incense drying fields."
+  - question: "What will I make?"
+    answer: "You stitch your own conical hat (Non La) with the artisans and try rolling incense paste onto the sticks."
+  - question: "Is transport included?"
+    answer: "Yes. The tour includes a limousine car, artisan workshop fees and a local guide."
+  - question: "Can I take photos in the incense fields?"
+    answer: "Yes. The last stop is the drying courtyard, where you can wear traditional Ao Dai and your new hat for photos."
+  - question: "Can I cancel?"
+    answer: "Yes. Free cancellation up to 24 hours in advance."
+
 # Danh sách nổi bật (slot="highlights")
 highlights:
   - title: "The Viral Incense Field"

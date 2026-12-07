@@ -76,6 +76,17 @@ Xong và đã merge → `[x]`.
 - [x] Sửa URL trong schema (JSON-LD) từ `phothesense.github.io` thành `phothesense.com`
 - [ ] Theo dõi lượt "Preferred source selections" trong Search Console
 
+### AI search (để ChatGPT, Perplexity, Gemini, Claude tìm thấy PhotheSense)
+- [x] Bật sitemap (`@astrojs/sitemap`) và thêm `public/robots.txt` cho phép bot của Google, Bing, OpenAI, Perplexity, Anthropic
+- [x] Dữ liệu có cấu trúc (JSON-LD) cho mỗi trang tour: giá, thời lượng, địa điểm, rating, FAQ
+- [x] Thêm FAQs cho các tour còn lại (chỉ dùng thông tin có trong file tour)
+- [x] Trang tổng hợp `/workshops-in-hanoi`
+- [x] Bài blog "Hanoi Itinerary: 1, 2 or 3 Days"
+- [ ] Chủ dự án bổ sung câu trả lời FAQ còn thiếu (ghi `CẦN BỔ SUNG` trong từng file tour), ví dụ: cách đến làng Đa Sỹ, độ tuổi trẻ em
+- [ ] Gắn link tới `/workshops-in-hanoi` từ menu hoặc trang chủ (cần chốt vị trí)
+- [ ] Gửi `sitemap-index.xml` lên Google Search Console và Bing Webmaster Tools
+- [ ] Ngoài website: Google Business Profile, review TripAdvisor/Google, đăng tour lên Viator/GetYourGuide/Airbnb
+
 ## Giai đoạn 6 — Giao diện (bàn sau)
 - [ ] Brainstorm thay đổi giao diện
 

@@ -11,6 +11,7 @@
   "dependencies": {
     "@astrojs/check": "^0.9.6",
     "@astrojs/mdx": "^4.3.13",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/libre-baskerville": "^5.2.10",
     "@fontsource/poppins": "^5.2.7",
     "@fontsource/roboto": "^5.2.9",
