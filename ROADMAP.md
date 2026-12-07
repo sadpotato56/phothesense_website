@@ -83,7 +83,9 @@ Xong và đã merge → `[x]`.
 - [x] Trang tổng hợp `/workshops-in-hanoi`
 - [x] Bài blog "Hanoi Itinerary: 1, 2 or 3 Days"
 - [x] Knife workshop: trẻ em từ 8 tuổi trở lên tham gia được (FAQ "Is it kid-friendly?")
-- [x] Gắn 6 link Google Maps của PhotheSense vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
+- [x] Gắn link Google Maps (5 sao) vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
+- [x] FAQ: khách muốn điểm nào thì báo khi đặt, không thì PhotheSense chọn và báo lại
+- [ ] 5 link Google Maps còn lại: 2 link chỉ là địa chỉ quản lý nội bộ (không phải doanh nghiệp), đã tạm gỡ khỏi JSON-LD; chờ chủ dự án chỉ ra link nào là doanh nghiệp để gắn lại
 - [x] FAQ "Where is…?": thêm địa chỉ 2 điểm Coffee Workshop (76 Hàng Gai, Bich cafe 34 Cầu Đất) và 2 điểm Knife Workshop (232 Tổ 5 Đa Sỹ, 176 Tổ 2 Kiến Hưng)
 - [ ] Gắn link Google Maps riêng cho từng địa điểm (chờ chủ dự án cho biết link nào là địa điểm nào)
 - [ ] Chủ dự án bổ sung câu trả lời FAQ còn thiếu (ghi `CẦN BỔ SUNG` trong từng file tour), ví dụ: cách đến làng Đa Sỹ, độ tuổi trẻ em

@@ -32,7 +32,7 @@ faqs:
   - question: "How long is the knife making workshop?"
     answer: "About 2–3 hours."
   - question: "Where is the workshop?"
-    answer: "In Da Sy, a centuries-old blacksmith village in Hanoi that dates back to the 16th–17th century. We have two workshop locations in the village: Knife Making Workshop PTS, 232 Tổ 5 Đa Sỹ, Kiến Hưng, Hà Nội, and Knife Making Class PTS, 176 Tổ 2, Kiến Hưng, Hà Nội."
+    answer: "In Da Sy, a centuries-old blacksmith village in Hanoi that dates back to the 16th–17th century. We have two workshop locations in the village: Knife Making Workshop PTS, 232 Tổ 5 Đa Sỹ, Kiến Hưng, Hà Nội, and Knife Making Class PTS, 176 Tổ 2, Kiến Hưng, Hà Nội. If you prefer one of them, tell us when you book. Otherwise, we choose the location and let you know."
   - question: "Who will teach me?"
     answer: "You work side by side with the village's only female master artisan, who has spent over 44 years at the forge, together with your local guide."
   - question: "Do I take the knife home?"
