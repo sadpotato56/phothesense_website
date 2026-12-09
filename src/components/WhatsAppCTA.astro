@@ -5,6 +5,7 @@
 //   <WhatsAppCTA message="Hi! Please send me the Egg Coffee recipe PDF" />
 import { Icon } from 'astro-icon/components';
 import '../styles/whatsapp-cta.css';
+import { whatsappLink } from '../data/contact';
 
 interface Props {
   /** Tin nhắn soạn sẵn khi khách mở WhatsApp */
@@ -14,9 +15,6 @@ interface Props {
   buttonText?: string;
 }
 
-// Số WhatsApp của PhotheSense (+84 81 3301611), định dạng wa.me: bỏ dấu "+" và khoảng trắng
-const WHATSAPP_NUMBER = '84813301611';
-
 const {
   message,
   title = 'Chat with us on WhatsApp',
@@ -24,13 +22,14 @@ const {
   buttonText = 'Message us on WhatsApp',
 } = Astro.props;
 
-const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+// Số WhatsApp lấy từ src/data/contact.ts
+const href = whatsappLink(message);
 ---
 
 <aside class="whatsapp-cta p-4 p-md-5 rounded-4 text-center my-5">
   <p class="whatsapp-cta-title h3 mb-3">{title}</p>
   <p class="whatsapp-cta-text mb-4">{text}</p>
-  <a href={href} class="whatsapp-cta-btn" target="_blank" rel="noopener">
+  <a href={href} class="whatsapp-cta-btn" target="_blank" rel="noopener" data-whatsapp-position="content-cta">
     <Icon name="fa6-brands:whatsapp" />
     <span>{buttonText}</span>
   </a>
