@@ -1,5 +1,6 @@
 ---
 import { Icon } from 'astro-icon/components';
+import { whatsappLink } from '../data/contact';
 ---
 
 <footer class="pts-footer">
@@ -45,7 +46,7 @@ import { Icon } from 'astro-icon/components';
         </a>
 
         <div class="footer-social">
-          <a href="https://wa.me/message/EWEIMPDVGCL7I1" aria-label="WhatsApp">
+          <a href={whatsappLink()} aria-label="WhatsApp" data-whatsapp-position="footer">
             <Icon name="fa6-brands:whatsapp" />
           </a>
           <a href="https://www.instagram.com/phothesense/" aria-label="Instagram">

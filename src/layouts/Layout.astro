@@ -124,6 +124,26 @@ const absoluteOgImage = new URL(ogImage, Astro.site ?? Astro.url.origin).href;
     <Footer />
     <script is:inline src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../script/script.js"></script>
+
+    <script>
+      // Meta Pixel: gửi sự kiện "Contact" khi khách bấm bất kỳ link WhatsApp nào.
+      // Pixel bị chặn (adblock) thì bỏ qua, link vẫn mở bình thường.
+      document.addEventListener('click', (e) => {
+        const target = e.target;
+        if (!(target instanceof Element)) return;
+        const link = target.closest('a[href*="wa.me/"]');
+        if (!link) return;
+
+        const fbq = (window as Window & { fbq?: (...args: unknown[]) => void }).fbq;
+        if (typeof fbq !== 'function') return;
+
+        fbq('track', 'Contact', {
+          content_name: 'WhatsApp',
+          content_category: link.getAttribute('data-whatsapp-position') ?? 'other',
+          page_path: window.location.pathname,
+        });
+      });
+    </script>
     
   </body>
 </html>

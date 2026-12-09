@@ -66,6 +66,10 @@ Xong và đã merge → `[x]`.
 ### Nút WhatsApp nổi (góc phải dưới, mọi trang)
 - [x] Bước 1: Nút WhatsApp nổi (mobile: tròn chỉ icon; desktop: có chữ "Chat with us"), nút lên đầu trang xếp phía trên; trang sản phẩm gửi câu soạn sẵn theo tên tour
 - [ ] Bước 2: Mobile: nhãn "Chat with us" hiện ~4 giây rồi thu lại thành icon (chỉ dùng CSS)
+- [x] Gom số WhatsApp về 1 file `src/data/contact.ts` (nút nổi, khung WhatsApp trong blog, footer cùng đọc từ đây)
+- [x] Footer: đổi link ngắn `wa.me/message/...` sang link số điện thoại, giống nút nổi
+- [x] Xoá `src/styles/post-detail.css` (không file nào dùng)
+- [x] Meta Pixel: gửi sự kiện `Contact` khi khách bấm bất kỳ link WhatsApp nào (kèm vị trí nút)
 
 ## Giai đoạn 4 — Hosting & kiểm tra
 - [ ] Xác định web đang host ở đâu
