@@ -63,6 +63,10 @@ Xong và đã merge → `[x]`.
 - [ ] Thêm `alt` và `loading="lazy"` cho ảnh
 - [x] Trang `/experience`: bấm tên tour mở trong cùng tab (bỏ `target="_blank"`)
 
+### Nút WhatsApp nổi (góc phải dưới, mọi trang)
+- [x] Bước 1: Nút WhatsApp nổi (mobile: tròn chỉ icon; desktop: có chữ "Chat with us"), nút lên đầu trang xếp phía trên; trang sản phẩm gửi câu soạn sẵn theo tên tour
+- [ ] Bước 2: Mobile: nhãn "Chat with us" hiện ~4 giây rồi thu lại thành icon (chỉ dùng CSS)
+
 ## Giai đoạn 4 — Hosting & kiểm tra
 - [ ] Xác định web đang host ở đâu
 - [ ] Bật preview link cho mỗi PR

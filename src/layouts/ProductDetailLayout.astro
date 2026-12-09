@@ -50,7 +50,12 @@ const faqsHtml = Astro.slots.has('faqs')
   : '';
 ---
 
-<Layout title={title} description={productSubtitle} headerType="subpage">
+<Layout
+  title={title}
+  description={productSubtitle}
+  headerType="subpage"
+  whatsappMessage={`Hi! I'm interested in the ${productTitle}`}
+>
   {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   <div id="header-placeholder" data-base-path="../"></div>
 
@@ -377,6 +382,7 @@ function initStickyFeatures() {
   const stickyBar = document.getElementById('stickyBar');
   const heroSection = document.querySelector('.about-this-activity'); 
   const scrollTopBtn = document.getElementById('scrollToTop');
+  const whatsappBtn = document.getElementById('floatingWhatsApp');
 
   // 1. Xử lý Sticky Bar
   // Kiểm tra tồn tại trước khi thêm sự kiện scroll
@@ -389,6 +395,11 @@ function initStickyFeatures() {
       
       if (scrollTopBtn) {
         scrollTopBtn.classList.toggle('lifted', pastHero);
+      }
+
+      // Đẩy nút WhatsApp nổi lên trên thanh đặt chỗ
+      if (whatsappBtn) {
+        whatsappBtn.classList.toggle('lifted', pastHero);
       }
     });
   }

@@ -56,10 +56,12 @@ img {
 /* ============================
    SCROLL TO TOP BUTTON
    ============================ */
+/* Nút nằm ngay phía trên nút WhatsApp nổi (floating-whatsapp.css):
+   desktop: WhatsApp cao 56px ở bottom 22px -> 22 + 56 + 12 = 90px */
 .scroll-to-top {
   position: fixed;
-  bottom: 22px;
-  right: 22px;
+  bottom: 90px;
+  right: 30px;
   width: 40px;
   height: 40px;
 
@@ -102,17 +104,26 @@ img {
 /* Class này sẽ được JS thêm vào khi Sticky Bar hiện ra */
 
 
+/* Mobile/tablet: WhatsApp tròn 56px ở bottom 18px, right 16px
+   -> nút lên đầu trang đặt giữa, phía trên: bottom 18 + 56 + 12 = 86px */
+@media (max-width: 991.98px) {
+  .scroll-to-top {
+    bottom: 86px;
+    right: 24px;
+  }
+
+  /* Trang sản phẩm: thanh đặt chỗ hiện lên, WhatsApp lên 84px -> 84 + 56 + 12 = 152px */
+  .scroll-to-top.lifted {
+    bottom: 152px !important;
+    transition: all 0.25s ease, bottom 0.4s ease; /* Hiệu ứng trượt mượt mà */
+  }
+}
+
 /* Mobile tweak */
 @media (max-width: 576px) {
   .scroll-to-top {
-    bottom: 18px;
-    right: 16px;
+    right: 26px;
     width: 36px;
     height: 36px;
   }
-
-  .scroll-to-top.lifted {
-  bottom: 80px !important; /* Cao hơn chiều cao Sticky Bar (thường là 80px) */
-  transition: bottom 0.4s ease; /* Hiệu ứng trượt mượt mà */
-}
 }
