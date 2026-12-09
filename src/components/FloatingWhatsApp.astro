@@ -1,0 +1,32 @@
+---
+// Nút WhatsApp nổi ở góc phải dưới, hiện trên mọi trang (đặt trong Layout.astro).
+// Chỉ là 1 link wa.me: không có script bên thứ ba, không tải thêm file.
+// Mobile/tablet: nút tròn chỉ có icon. Desktop (>= 992px): nút to có chữ.
+import { Icon } from 'astro-icon/components';
+import '../styles/floating-whatsapp.css';
+
+interface Props {
+  /** Tin nhắn soạn sẵn khi khách mở WhatsApp */
+  message?: string;
+}
+
+// Số WhatsApp của PhotheSense (+84 81 3301611), giống trong WhatsAppCTA.astro
+const WHATSAPP_NUMBER = '84813301611';
+
+const { message = 'Hi PhotheSense! I have a question' } = Astro.props;
+
+// Câu soạn sẵn được ghép vào link lúc build, không tốn gì khi khách tải trang
+const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+---
+
+<a
+  id="floatingWhatsApp"
+  href={href}
+  class="floating-whatsapp"
+  target="_blank"
+  rel="noopener"
+  aria-label="Chat with us on WhatsApp"
+>
+  <Icon name="fa6-brands:whatsapp" aria-hidden="true" />
+  <span class="floating-whatsapp-label">Chat with us</span>
+</a>

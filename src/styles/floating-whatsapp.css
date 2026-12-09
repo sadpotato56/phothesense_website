@@ -1,0 +1,72 @@
+/* ============================
+   NÚT WHATSAPP NỔI (src/components/FloatingWhatsApp.astro)
+   Nằm góc phải dưới; nút "lên đầu trang" (base.css) xếp ngay phía trên.
+   ============================ */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 18px;
+  right: 16px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background-color: #25d366; /* Xanh nhận diện WhatsApp */
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 99999999; /* Ngang nút lên đầu trang */
+  transition: transform 0.2s ease, box-shadow 0.2s ease, bottom 0.4s ease;
+}
+
+.floating-whatsapp:hover,
+.floating-whatsapp:focus-visible {
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.floating-whatsapp svg {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+/* Mobile/tablet: chỉ hiện icon, chữ dành cho trình đọc màn hình đã có ở aria-label */
+.floating-whatsapp-label {
+  display: none;
+}
+
+/* Trang sản phẩm: khi thanh đặt chỗ (mobile/tablet) hiện lên thì đẩy nút lên trên thanh */
+@media (max-width: 991.98px) {
+  .floating-whatsapp.lifted {
+    bottom: 84px;
+  }
+}
+
+/* Desktop: nút to hơn, có chữ */
+@media (min-width: 992px) {
+  .floating-whatsapp {
+    bottom: 22px;
+    right: 22px;
+    width: auto;
+    height: 56px;
+    padding: 0 24px 0 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+
+  .floating-whatsapp svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .floating-whatsapp-label {
+    display: inline;
+  }
+}
