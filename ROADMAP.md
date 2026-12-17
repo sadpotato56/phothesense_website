@@ -98,6 +98,13 @@ Xong và đã merge → `[x]`.
 - [ ] Gắn link Google Maps riêng cho từng địa điểm (chờ chủ dự án cho biết link nào là địa điểm nào)
 - [ ] Chủ dự án bổ sung câu trả lời FAQ còn thiếu (ghi `CẦN BỔ SUNG` trong từng file tour), ví dụ: cách đến làng Đa Sỹ, độ tuổi trẻ em
 - [ ] Gắn link tới `/workshops-in-hanoi` từ menu hoặc trang chủ (cần chốt vị trí)
+- [x] Coffee Workshop: tiêu đề và H1 có cụm "Coffee Workshop in Hanoi", đoạn mở đầu 2–3 câu trả lời thẳng (giá, thời lượng, 6 món, địa điểm), thêm 5 FAQ
+- [x] Trang chủ: thẻ Coffee Workshop và Knife Workshop dẫn thẳng tới trang sản phẩm (trước đó dẫn sang `/blog` và `/experience`)
+- [ ] Coffee Workshop: chủ dự án bổ sung độ tuổi trẻ em, số khách tối đa, giờ bắt đầu, có nhận đặt trong ngày không
+- [ ] Thống nhất giá USD ở thẻ trang chủ ("From $19") với giá ₫585,000 trên trang sản phẩm
+- [ ] Thống nhất số review trên trang chủ ("5000+ Testimonials" và "over 1,000 outstanding reviews")
+- [ ] Thẻ trang chủ Hanoi Street Stories, Sapa Home Stories, Banh Mi Tour vẫn dẫn sang `/blog`
+- [ ] Dòng "Last updated" trên trang sản phẩm (cần thêm field mới)
 - [ ] Gửi `sitemap-index.xml` lên Google Search Console và Bing Webmaster Tools
 - [ ] Ngoài website: Google Business Profile, review TripAdvisor/Google, đăng tour lên Viator/GetYourGuide/Airbnb
 
