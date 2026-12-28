@@ -48,6 +48,8 @@ itinerary:
     desc: "Discover Vietnamese specialty coffee beans. Share your impressions as we explore the aromas and profiles of locally sourced, hand-picked beans."
   - title: "Hand-Crafting the 6 Icons"
     desc: "Over two and a half relaxed hours, craft each coffee by hand (Egg, Coconut, Salt, and more). Adjust the sweetness and strength to your preference under local guidance."
+  - title: "Before You Go"
+    desc: "We'll send you the recipes, so you can make these coffees at home. Then stay a little longer and ask us anything: where our family goes for noodles, which shops we buy from, what we'd skip. We'll mark the places on your map."
 
 
 ---
