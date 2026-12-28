@@ -21,7 +21,7 @@ const hero = [
 ];
 const cabins = d.cabins ?? [];
 const facts = (d.meta_list ?? []).slice(0, 4);
-const TBC = 'Price on request'; // Hiện khi cabin chưa có price
+const TBC = 'Contact us for the best price'; // Hiện khi cabin chưa có price
 ---
 <Layout title={d.title} description={d.productSubtitle} headerType="subpage" whatsappMessage={`Hi! I'm interested in the ${d.productTitle}`}>
   {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
@@ -45,11 +45,10 @@ const TBC = 'Price on request'; // Hiện khi cabin chưa có price
           {cabins.length > 0 && (
             <section id="cabins">
               <h2>Choose your cabin</h2>
-              <p>Every cabin has a private balcony, air conditioning and its own bathroom.</p>
               <div class="c-cabins">
                 {cabins.map((c, i) => (
                   <label class="c-cabin">
-                    <input type="radio" name="cabin" value={c.name} data-price={c.price ?? TBC} checked={i === 0} />
+                    <input type="radio" name="cabin" value={c.name} data-price={c.price ?? TBC} data-unit={c.price ? d.priceUnit : ''} checked={i === 0} />
                     {c.image ? <img src={pic(c.image)} alt={c.name} loading="lazy" /> : <span class="c-nophoto">Photo coming soon</span>}
                     <span class="c-cabin-body">
                       <strong>{c.name}</strong>
@@ -57,10 +56,16 @@ const TBC = 'Price on request'; // Hiện khi cabin chưa có price
                       <span>{c.sleeps}</span>
                       {c.extra && <span class="c-soft">{c.extra}</span>}
                     </span>
-                    <span class="c-cabin-side"><b>{c.price ?? TBC}</b><span class="c-pick"></span></span>
+                    <span class="c-cabin-side"><span class="c-cost"><b>{c.price ?? TBC}</b>{c.price && d.priceUnit && <small>{d.priceUnit}</small>}</span><span class="c-pick"></span></span>
                   </label>
                 ))}
               </div>
+              {(d.amenities ?? []).length > 0 && (
+                <div class="c-amen">
+                  <h3>In every cabin</h3>
+                  <ul>{(d.amenities ?? []).map((t) => <li><Icon name="fa6-solid:check" width="14" height="14" />{t}</li>)}</ul>
+                </div>
+              )}
             </section>
           )}
 
@@ -94,7 +99,7 @@ const TBC = 'Price on request'; // Hiện khi cabin chưa có price
 
         <aside class="c-book" id="book">
           <form id="cruiseForm" data-tour={d.productTitle} data-wa={whatsappLink('x')}>
-            <p class="c-price"><b id="bkPrice">{cabins[0]?.price ?? TBC}</b> {cabins.some((c) => c.price) && <span>per person</span>}</p>
+            <p class="c-price"><b id="bkPrice">{cabins[0]?.price ?? TBC}</b> <span id="bkUnit">{cabins[0]?.price ? d.priceUnit : ''}</span></p>
             <label for="bkCabin">Cabin</label>
             <select id="bkCabin">{cabins.map((c) => <option>{c.name}</option>)}</select>
             <label for="bkDate">Boarding date</label>
@@ -144,12 +149,12 @@ const TBC = 'Price on request'; // Hiện khi cabin chưa có price
       const send = document.getElementById('bkSend') as HTMLAnchorElement | null;
       if (!form || !r || !send) return;
       const set = (id: string, t: string) => { const n = document.getElementById(id); if (n) n.textContent = t; };
-      set('bkPrice', r.dataset.price ?? ''); set('stPrice', r.dataset.price ?? ''); set('stCabin', r.value);
+      set('bkPrice', r.dataset.price ?? ''); set('bkUnit', r.dataset.unit ?? ''); set('stPrice', r.dataset.price ?? ''); set('stCabin', r.value);
       const cab = el('bkCabin'); if (cab) cab.value = r.value;
       const url = new URL(form.dataset.wa ?? '');
       url.searchParams.set('text', [
         `Hi! I'd like to check availability for ${form.dataset.tour}.`,
-        `Cabin: ${r.value}`,
+        `Cabin: ${r.value}${r.dataset.unit ? ` (${r.dataset.price} ${r.dataset.unit})` : ' (please send me your best price)'}`,
         `Boarding date: ${el('bkDate')?.value || 'flexible'}`,
         `Guests: ${el('bkAdults')?.value} adults, ${el('bkKids')?.value} children`,
         `Hanoi transfer: ${el('bkCar')?.value}`,

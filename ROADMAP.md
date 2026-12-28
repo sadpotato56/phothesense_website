@@ -39,7 +39,8 @@ Xong và đã merge → `[x]`.
 
 ### Tour mới: Reverie Cruise
 - [x] Thêm layout riêng cho cruise (`pageLayout: "cruise"`) và tour `reverie-cruise-ha-long-bay`
-- [ ] Reverie Cruise: giá từng hạng cabin (đang hiện "Price on request")
+- [x] Reverie Cruise: giá Junior Suite ₫6,800,000 và Executive Suite ₫8,200,000 (mỗi cabin, 2 khách); hạng khác mời liên hệ
+- [ ] Reverie Cruise: xác nhận giá đã gồm thuế và phí dịch vụ chưa, foot massage ở Reverie Suite
 - [ ] Reverie Cruise: chính sách huỷ, hoàn tiền khi cấm vịnh, giá trẻ em, giá xe đưa đón
 - [ ] Reverie Cruise: ảnh riêng cho Signature Suite và Reverie Suite (sale kit đang trùng ảnh)
 - [ ] Quyết định giữ hay bỏ tour cũ `ha-long-bay-slow-day-cruise`

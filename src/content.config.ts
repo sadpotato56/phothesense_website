@@ -49,12 +49,14 @@ const cabinItem = z.object({
   bed: z.string(),
   sleeps: z.string(),
   extra: optionalText,
-  price: optionalText, // Trống thì hiện "Price on request"
+  price: optionalText, // Trống thì hiện "Contact us for the best price"
 });
 
 const cruiseFields = {
   pageLayout: z.enum(['default', 'cruise']).optional(),
+  priceUnit: optionalText, // Ví dụ "per cabin, for 2 guests"
   cabins: z.array(cabinItem).optional(),
+  amenities: z.array(z.string()).optional(),
   included: z.array(z.string()).optional(),
   notIncluded: z.array(z.string()).optional(),
   transfers: z.array(highlightItem).optional(),
