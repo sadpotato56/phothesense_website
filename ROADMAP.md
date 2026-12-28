@@ -37,6 +37,13 @@ Xong và đã merge → `[x]`.
 - [x] Thêm "Ha Long" vào bộ lọc Location ở trang `/experience`
 - [x] Thẻ "NINH BINH SLOW ESCAPE" trên trang chủ trỏ tới `/experience/ninh-binh-slow-escape`
 
+### Tour mới: Reverie Cruise
+- [x] Thêm layout riêng cho cruise (`pageLayout: "cruise"`) và tour `reverie-cruise-ha-long-bay`
+- [ ] Reverie Cruise: giá từng hạng cabin (đang hiện "Price on request")
+- [ ] Reverie Cruise: chính sách huỷ, hoàn tiền khi cấm vịnh, giá trẻ em, giá xe đưa đón
+- [ ] Reverie Cruise: ảnh riêng cho Signature Suite và Reverie Suite (sale kit đang trùng ảnh)
+- [ ] Quyết định giữ hay bỏ tour cũ `ha-long-bay-slow-day-cruise`
+
 ### Dữ liệu còn thiếu của 2 tour mới (chủ dự án bàn rồi bổ sung)
 - [ ] Cả 2 tour: `calLink` / `calNamespace` đang tạm dùng `phothesense/quick-chat`, cần event Cal.com riêng
 - [ ] Cả 2 tour: `thumbnail` trống (thẻ ở trang danh sách hiện ảnh lỗi), `galleryJsonPath` trống, chưa có review
