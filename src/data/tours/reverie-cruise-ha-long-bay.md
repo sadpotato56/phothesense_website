@@ -6,7 +6,7 @@ type: ""               # CẦN BỔ SUNG: bộ lọc chưa có loại "cruise"
 badge: "New"
 productTitle: "Reverie Cruise: Overnight in Ha Long & Lan Ha Bay"
 productSubtitle: "Kayak in quiet Lan Ha Bay, roll spring rolls with the ship's chef, and wake up to Tai Chi between the limestone islands."
-price: "Price on request"   # CẦN BỔ SUNG: sales kit không có giá
+price: "₫6,800,000 / cabin"   # Giá thấp nhất (Junior Suite), cho 2 khách
 galleryJsonPath: "/picture/ha-long/reverie-cruise-ha-long-bay/gallery.json"
 calLink: "phothesense/quick-chat"   # TẠM: dùng quick-chat, cần link Cal.com riêng cho tour
 calNamespace: "quick-chat"          # TẠM
@@ -27,6 +27,8 @@ meta_list:
 # Câu hỏi thường gặp (hiện sau "What guests are saying"; để trống thì ẩn)
 # CẦN BỔ SUNG (chủ dự án): chính sách huỷ, phí xe đưa đón, giá trẻ em, phụ thu lễ Tết — sales kit không ghi số tiền.
 faqs:
+  - question: "Is the price per person or per cabin?"
+    answer: "Per cabin, for two guests. For the Family, Signature and Reverie Suites, message us and we'll send you our best price."
   - question: "Is transport from Hanoi included?"
     answer: "No, but a shared limousine van from the Old Quarter can be added. The drive to Tuan Chau takes about 2.5 hours."
   - question: "Which meals are included?"
@@ -67,12 +69,22 @@ itinerary:
 
 # ===== Dữ liệu riêng cho layout cruise =====
 pageLayout: "cruise"
-cabins:   # CẦN BỔ SUNG: price cho từng hạng
-  - { name: "Junior Suite", image: "junior-suite-bay-view", size: "25 m²", bed: "Queen or twin", sleeps: "2 adults + 1 child under 5", extra: "1st deck. Connecting rooms available" }
-  - { name: "Executive Suite", image: "executive-suite", size: "30 m²", bed: "Queen", sleeps: "2 adults + 1 child under 5", extra: "2nd and 3rd decks. Bathtub, fruit basket" }
+priceUnit: "per cabin, for 2 guests"
+cabins:   # Hạng không có price sẽ hiện "Contact us for the best price"
+  - { name: "Junior Suite", image: "junior-suite-bay-view", size: "25 m²", bed: "Queen or twin", sleeps: "2 adults + 1 child under 5", extra: "1st deck. Walk-in shower, seasonal fruit. Connecting rooms available", price: "₫6,800,000" }
+  - { name: "Executive Suite", image: "executive-suite", size: "30 m²", bed: "Queen", sleeps: "2 adults + 1 child under 5", extra: "2nd and 3rd decks. Bathtub, fruit basket", price: "₫8,200,000" }
   - { name: "Family Suite", image: "family-suite", size: "35 m²", bed: "Queen + single", sleeps: "3 adults + 1 child under 5", extra: "3rd deck. Only one on board. Bathtub, fruit, wine" }
   - { name: "Signature Suite", image: "top-suite-bedroom", size: "40 m²", bed: "King", sleeps: "2 adults + 1 child under 5", extra: "2nd deck. Bathtub, sofa, fruit, wine" }
-  - { name: "Reverie Suite", image: "top-suite-terrace", size: "40 m²", bed: "King", sleeps: "2 adults + 1 child under 5", extra: "3rd deck. Private sun terrace, foot massage, wine" }
+  - { name: "Reverie Suite", image: "top-suite-terrace", size: "40 m²", bed: "King", sleeps: "2 adults + 1 child under 5", extra: "3rd deck. Private sun terrace, bathtub, sofa, fruit, wine" }
+amenities:   # Có ở mọi cabin (theo factsheet)
+  - "Private balcony"
+  - "Air conditioning"
+  - "Sitting area"
+  - "Bathrobes and toiletries"
+  - "Hair dryer"
+  - "Safe"
+  - "TV and telephone"
+  - "Tea and coffee"
 included:
   - "Cabin with private balcony and en-suite bathroom"
   - "Lunch, dinner, light breakfast and brunch"
@@ -89,7 +101,7 @@ notIncluded:
   - "Tips and personal expenses"
   - "Holiday surcharge: Christmas Eve, New Year and Tet"
 transfers:
-  - { icon: "fa6-solid:van-shuttle", title: "Shared limousine van", desc: "Old Quarter pickup 8:00–8:45 AM. Back around 3:00–3:40 PM next day." }
+  - { icon: "fa6-solid:van-shuttle", title: "Shared limousine van", desc: "Old Quarter pickup 8:00–8:45 AM. Back around 3:00–3:40 PM next day. Pickup elsewhere may cost extra." }
   - { icon: "fa6-solid:car", title: "Private car", desc: "Leaves on your schedule. On request." }
   - { icon: "fa6-solid:location-dot", title: "Make your own way", desc: "Be at the Reverie lounge, Tuan Chau port, by 11:20 AM." }
 onboard:
@@ -104,7 +116,7 @@ days:
       - { time: "11:20 AM", title: "Check in at Tuan Chau", desc: "Then about 45 minutes by tender to the ship." }
       - { time: "12:45 PM", title: "Buffet lunch as we sail", desc: "Settle into your cabin afterwards." }
       - { time: "3:00 PM", title: "Kayak and swim at Ao Ech", desc: "About 90 minutes among the islets of Lan Ha Bay." }
-      - { time: "5:30 PM", title: "Sunset on the top deck", desc: "Spring roll class with the chef at 6:00 PM." }
+      - { time: "5:30 PM", title: "Sunset on the top deck", desc: "Happy hour until 6:30 PM: buy two drinks, get one free. Spring roll class at 6:00 PM." }
       - { time: "7:00 PM", title: "Set-menu dinner", desc: "Squid fishing from 8:30 PM, if you like." }
   - title: "Day 2: Sunrise and Bright Cave"
     meals: "Light breakfast, brunch"
