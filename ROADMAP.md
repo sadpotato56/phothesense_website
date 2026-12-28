@@ -94,6 +94,7 @@ Xong và đã merge → `[x]`.
 - [x] Gắn link Google Maps (5 sao) vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
 - [x] FAQ: khách muốn điểm nào thì báo khi đặt, không thì PhotheSense chọn và báo lại
 - [x] Coffee workshop: cập nhật FAQ hạt cà phê (Robusta, Fine Robusta Gia Lai), thêm FAQ cho khách không uống caffeine
+- [x] Coffee workshop: thêm bước cuối "Before You Go" vào The Journey (gửi công thức, host chỉ chỗ ăn uống, mua sắm)
 - [x] Gắn thêm 3 link Google Maps doanh nghiệp vào JSON-LD; bỏ 2 link địa chỉ quản lý nội bộ (`sXRYFJL1ow5iKJAP9`, `2HHHF8uHRDck6NEw5`) theo xác nhận của chủ dự án
 - [x] FAQ "Where is…?": thêm địa chỉ 2 điểm Coffee Workshop (76 Hàng Gai, Bich cafe 34 Cầu Đất) và 2 điểm Knife Workshop (232 Tổ 5 Đa Sỹ, 176 Tổ 2 Kiến Hưng)
 - [ ] Gắn link Google Maps riêng cho từng địa điểm (chờ chủ dự án cho biết link nào là địa điểm nào)
