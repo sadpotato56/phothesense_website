@@ -34,7 +34,9 @@ faqs:
   - question: "Is food included?"
     answer: "Yes. A seasonal Hanoi snack is paired with the coffees."
   - question: "What coffee beans do you use?"
-    answer: "We use both Arabica and Robusta beans."
+    answer: "We use Vietnamese Robusta. We also tasted many Fine Robusta beans, and we invite you to try the best one we found this season, from Gia Lai."
+  - question: "Can I join if I don't drink caffeine?"
+    answer: "Absolutely! With decaf (just a trace of caffeine), you can make all 6 coffees. With Đắk Lắk cacao, you can make the egg, salt and coconut versions; black, brown and bạc xỉu still need coffee, regular or decaf. Great for kids and expecting mums too. Just tell us when you book."
   - question: "Do you have vegan or lactose-free options?"
     answer: "Yes. We can accommodate vegan and lactose-intolerant guests."
 
