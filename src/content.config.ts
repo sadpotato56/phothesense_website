@@ -41,6 +41,34 @@ const faqItem = z.object({
   answer: z.string(),
 });
 
+// --- Chỉ dùng cho layout cruise (pageLayout: "cruise"). Tất cả đều được để trống. ---
+const cabinItem = z.object({
+  name: z.string(),
+  image: optionalText,
+  size: z.string(),
+  bed: z.string(),
+  sleeps: z.string(),
+  extra: optionalText,
+  price: optionalText, // Trống thì hiện "Contact us for the best price"
+});
+
+const cruiseFields = {
+  pageLayout: z.enum(['default', 'cruise']).optional(),
+  priceUnit: optionalText, // Ví dụ "per cabin, for 2 guests"
+  cabins: z.array(cabinItem).optional(),
+  amenities: z.array(z.string()).optional(),
+  included: z.array(z.string()).optional(),
+  notIncluded: z.array(z.string()).optional(),
+  transfers: z.array(highlightItem).optional(),
+  onboard: z.array(z.object({ title: z.string(), image: z.string(), desc: z.string() })).optional(),
+  days: z.array(z.object({
+    title: z.string(),
+    meals: optionalText,
+    stops: z.array(z.object({ time: z.string(), title: z.string(), desc: optionalText })),
+  })).optional(),
+  policies: z.array(highlightItem).optional(),
+};
+
 // Điền sai (trỏ tới file không tồn tại) thì báo lỗi.
 const galleryJsonPath = z.preprocess(
   emptyToUndefined,
@@ -98,6 +126,8 @@ const tourSchema = z
     thumbnail: optionalText,
     location: optionalText,
     type: optionalText,
+
+    ...cruiseFields,
   })
   .transform((data) => {
     const missing = TIER_2_FIELDS.filter((key) => {

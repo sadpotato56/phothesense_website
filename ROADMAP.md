@@ -37,6 +37,14 @@ Xong và đã merge → `[x]`.
 - [x] Thêm "Ha Long" vào bộ lọc Location ở trang `/experience`
 - [x] Thẻ "NINH BINH SLOW ESCAPE" trên trang chủ trỏ tới `/experience/ninh-binh-slow-escape`
 
+### Tour mới: Reverie Cruise
+- [x] Thêm layout riêng cho cruise (`pageLayout: "cruise"`) và tour `reverie-cruise-ha-long-bay`
+- [x] Reverie Cruise: giá Junior Suite ₫6,800,000 và Executive Suite ₫8,200,000 (mỗi cabin, 2 khách); hạng khác mời liên hệ
+- [ ] Reverie Cruise: xác nhận giá đã gồm thuế và phí dịch vụ chưa, foot massage ở Reverie Suite
+- [ ] Reverie Cruise: chính sách huỷ, hoàn tiền khi cấm vịnh, giá trẻ em, giá xe đưa đón
+- [ ] Reverie Cruise: ảnh riêng cho Signature Suite và Reverie Suite (sale kit đang trùng ảnh)
+- [ ] Quyết định giữ hay bỏ tour cũ `ha-long-bay-slow-day-cruise`
+
 ### Dữ liệu còn thiếu của 2 tour mới (chủ dự án bàn rồi bổ sung)
 - [ ] Cả 2 tour: `calLink` / `calNamespace` đang tạm dùng `phothesense/quick-chat`, cần event Cal.com riêng
 - [ ] Cả 2 tour: `thumbnail` trống (thẻ ở trang danh sách hiện ảnh lỗi), `galleryJsonPath` trống, chưa có review
@@ -93,15 +101,18 @@ Xong và đã merge → `[x]`.
 - [x] Knife workshop: trẻ em từ 8 tuổi trở lên tham gia được (FAQ "Is it kid-friendly?")
 - [x] Gắn link Google Maps (5 sao) vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
 - [x] FAQ: khách muốn điểm nào thì báo khi đặt, không thì PhotheSense chọn và báo lại
+- [x] Coffee workshop: cập nhật FAQ hạt cà phê (Robusta, Fine Robusta Gia Lai), thêm FAQ cho khách không uống caffeine
+- [x] Coffee workshop: giá mới 6 loại ₫600,000, 4 loại ₫550,000 (trang sản phẩm, FAQ, bài blog chi phí)
+- [x] Coffee workshop: thêm bước cuối "Before You Go" vào The Journey (gửi công thức, host chỉ chỗ ăn uống, mua sắm)
 - [x] Gắn thêm 3 link Google Maps doanh nghiệp vào JSON-LD; bỏ 2 link địa chỉ quản lý nội bộ (`sXRYFJL1ow5iKJAP9`, `2HHHF8uHRDck6NEw5`) theo xác nhận của chủ dự án
 - [x] FAQ "Where is…?": thêm địa chỉ 2 điểm Coffee Workshop (76 Hàng Gai, Bich cafe 34 Cầu Đất) và 2 điểm Knife Workshop (232 Tổ 5 Đa Sỹ, 176 Tổ 2 Kiến Hưng)
 - [ ] Gắn link Google Maps riêng cho từng địa điểm (chờ chủ dự án cho biết link nào là địa điểm nào)
 - [ ] Chủ dự án bổ sung câu trả lời FAQ còn thiếu (ghi `CẦN BỔ SUNG` trong từng file tour), ví dụ: cách đến làng Đa Sỹ, độ tuổi trẻ em
 - [ ] Gắn link tới `/workshops-in-hanoi` từ menu hoặc trang chủ (cần chốt vị trí)
-- [x] Coffee Workshop: tiêu đề và H1 có cụm "Coffee Workshop in Hanoi", đoạn mở đầu 2–3 câu trả lời thẳng (giá, thời lượng, 6 món, địa điểm), thêm 5 FAQ
+- [x] Coffee Workshop: tiêu đề và H1 có cụm "Coffee Workshop in Hanoi", đoạn mở đầu 2–3 câu trả lời thẳng (giá, thời lượng, 6 món, địa điểm), thêm 4 FAQ
 - [x] Trang chủ: thẻ Coffee Workshop và Knife Workshop dẫn thẳng tới trang sản phẩm (trước đó dẫn sang `/blog` và `/experience`)
 - [ ] Coffee Workshop: chủ dự án bổ sung độ tuổi trẻ em, số khách tối đa, giờ bắt đầu, có nhận đặt trong ngày không
-- [ ] Thống nhất giá USD ở thẻ trang chủ ("From $19") với giá ₫585,000 trên trang sản phẩm
+- [ ] Thống nhất giá USD ở thẻ trang chủ ("From $19") với giá ₫550,000–₫600,000 trên trang sản phẩm
 - [ ] Thống nhất số review trên trang chủ ("5000+ Testimonials" và "over 1,000 outstanding reviews")
 - [ ] Thẻ trang chủ Hanoi Street Stories, Sapa Home Stories, Banh Mi Tour vẫn dẫn sang `/blog`
 - [ ] Dòng "Last updated" trên trang sản phẩm (cần thêm field mới)
@@ -112,7 +123,7 @@ Xong và đã merge → `[x]`.
 - [ ] Brainstorm thay đổi giao diện
 
 ## Giai đoạn 7 — Blog cà phê + WhatsApp + AI search
-Thông tin đã chốt: Coffee Workshop 2.5 giờ, ₫585,000, open bar (khách pha món gì cũng được).
+Thông tin đã chốt: Coffee Workshop 2.5 giờ, 6 loại ₫600,000 / 4 loại ₫550,000, open bar (khách pha món gì cũng được).
 Không có cà phê sữa chua (chỉ nhắc trong blog, ghi rõ "không có trong menu"). Không có ring workshop.
 - [x] Bước 1: Component `WhatsAppCTA` (link wa.me/84813301611 kèm tin nhắn soạn sẵn)
 - [x] Bước 2: Sửa thời lượng trang Coffee Workshop thành 2.5 giờ

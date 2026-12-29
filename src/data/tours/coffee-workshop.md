@@ -5,8 +5,8 @@ location: "hanoi"     # Để lọc (hanoi, sapa, ninh-binh)
 type: "workshop"      # Để lọc (workshop, city-tour, walking-tour)
 badge: "Best Seller"  # Nhãn dán trên ảnh
 productTitle: "Coffee Workshop in Hanoi: Make 6 Iconic Vietnamese Coffees in a Heritage Home"
-productSubtitle: "Hands-on coffee workshop in Hanoi: make egg, salt, coconut coffee and more with locals in a 100-year-old home. 2.5 hours, ₫585,000, small groups."
-price: "₫585,000"
+productSubtitle: "Hands-on coffee workshop in Hanoi: make egg, salt, coconut coffee and more with locals in a 100-year-old home. 2.5 hours, small groups, from ₫550,000."
+price: "₫600,000"
 galleryJsonPath: "/picture/coffee_workshop/gallery.json"
 calLink: "phothesense/coffeeworkshop"
 calNamespace: "coffeeworkshop"
@@ -21,6 +21,7 @@ meta_list:
   - { icon: "fa6-solid:language", text: "Instructor: English, Vietnamese" }
   - { icon: "fa6-solid:users-rectangle", text: "Intentionally small groups for close guidance" }
   - { icon: "fa6-solid:mug-hot", text: "Craft 6 styles: black, brown, egg, coconut, white & salt coffee" }
+  - { icon: "fa6-solid:tag", text: "Per person: 6 coffees ₫600,000, or 4 coffees ₫550,000" }
   - { icon: "fa6-solid:receipt", text: "Includes full detailed recipes to take home and more" }
   - { icon: "fa6-solid:location-dot", text: "Location: 76 P. Hàng Gai (Old Quarter) or Bich cafe, 34 P. Cầu Đất, Hanoi" }
   - { icon: "fa6-solid:chalkboard-user", text: "Travel questions warmly welcomed by local elders" }
@@ -31,14 +32,16 @@ meta_list:
 faqs:
   - question: "Where is the coffee workshop?"
     answer: "We have two locations in Hanoi: Vietnamese Coffee Workshop - PTS, 76 P. Hàng Gai in Hanoi Old Quarter (Hoàn Kiếm), and Bich cafe, 34 P. Cầu Đất, Hồng Hà, Hà Nội. If you prefer one of them, tell us when you book. Otherwise, we choose the location and let you know."
+  - question: "How much does the coffee workshop in Hanoi cost?"
+    answer: "Make 6 coffees for ₫600,000 per person, or 4 coffees for ₫550,000 per person. Tell us which one you want when you book."
   - question: "Is food included?"
     answer: "Yes. A seasonal Hanoi snack is paired with the coffees."
   - question: "What coffee beans do you use?"
-    answer: "We use both Arabica and Robusta beans."
+    answer: "We use Vietnamese Robusta. We also tasted many Fine Robusta beans, and we invite you to try the best one we found this season, from Gia Lai."
+  - question: "Can I join if I don't drink caffeine?"
+    answer: "Absolutely! With decaf (just a trace of caffeine), you can make all 6 coffees. With Đắk Lắk cacao, you can make the egg, salt and coconut versions; black, brown and bạc xỉu still need coffee, regular or decaf. Great for kids and expecting mums too. Just tell us when you book."
   - question: "Do you have vegan or lactose-free options?"
     answer: "Yes. We can accommodate vegan and lactose-intolerant guests."
-  - question: "How much does the coffee workshop in Hanoi cost?"
-    answer: "₫585,000 per person for about 2.5 hours. That includes six coffees, Arabica and Robusta tasting, a seasonal Hanoi snack and full recipes to take home. Free cancellation up to 24 hours in advance."
   - question: "Which Vietnamese coffees will I make?"
     answer: "Six: black coffee, classic brown coffee with condensed milk, egg coffee, coconut coffee, white coffee and salt coffee."
   - question: "Do I need any coffee experience?"
@@ -57,12 +60,14 @@ itinerary:
     desc: "Discover Vietnamese specialty coffee beans. Share your impressions as we explore the aromas and profiles of locally sourced, hand-picked beans."
   - title: "Hand-Crafting the 6 Icons"
     desc: "Over two and a half relaxed hours, craft each coffee by hand (Egg, Coconut, Salt, and more). Adjust the sweetness and strength to your preference under local guidance."
+  - title: "Before You Go"
+    desc: "We'll send you the recipes, so you can make these coffees at home. Then stay a little longer and ask us anything: where our family goes for noodles, which shops we buy from, what we'd skip. We'll mark the places on your map."
 
 
 ---
 
 
-This is a hands-on Vietnamese coffee workshop in Hanoi, held at 76 P. Hàng Gai in the Old Quarter or at Bich cafe, 34 P. Cầu Đất. In about 2.5 hours you make six coffees yourself: black coffee, “brown” condensed milk coffee, egg coffee, coconut coffee, white coffee and salt coffee. It costs ₫585,000 per person and includes Arabica and Robusta tasting, a seasonal Hanoi snack, full recipes to take home and free cancellation up to 24 hours in advance.
+This is a hands-on Vietnamese coffee workshop in Hanoi, held at 76 P. Hàng Gai in the Old Quarter or at Bich cafe, 34 P. Cầu Đất. In about 2.5 hours you make six coffees yourself: black coffee, “brown” condensed milk coffee, egg coffee, coconut coffee, white coffee and salt coffee. It costs ₫600,000 per person for 6 coffees, or ₫550,000 for 4, and includes a Vietnamese Robusta tasting, a seasonal Hanoi snack, full recipes to take home and free cancellation up to 24 hours in advance.
 
 Guided by a passionate Coffee Master, you’ll brew six authentic Vietnamese coffee styles, from bold black and classic “brown” condensed milk coffee to Hanoi’s legendary egg coffee, tropical coconut coffee, smooth white coffee, and intriguingly complex salt coffee.
 

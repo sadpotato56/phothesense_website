@@ -1,0 +1,175 @@
+---
+// Layout riêng cho tour cruise. Chọn bằng `pageLayout: "cruise"` trong file tour.
+// Thứ tự: ảnh + khung đặt chỗ -> cabin -> giá gồm gì -> lịch trình -> di chuyển -> trên tàu -> chính sách -> FAQ.
+import type { CollectionEntry } from 'astro:content';
+import { Icon } from 'astro-icon/components';
+import Layout from './Layout.astro';
+import { whatsappLink } from '../data/contact';
+import '../styles/cruise-detail.css';
+
+interface Props { tour: CollectionEntry<'tours'>; jsonLd?: object }
+const { tour, jsonLd } = Astro.props;
+const d = tour.data;
+const dir = (d.galleryJsonPath ?? '').replace(/gallery\.json$/, '');
+const pic = (name: string) => `${dir}${name}.webp`;
+const hero = [
+  [d.thumbnail ?? '', 'The ship among the limestone islands'],
+  [pic('junior-suite-bay-view'), 'Junior Suite with a bay view'],
+  [pic('sundeck-limestone-view'), 'Sundeck facing the cliffs'],
+  [pic('pool-deck-lounge'), 'Pool deck'],
+  [pic('executive-suite-balcony'), 'Private balcony'],
+];
+const cabins = d.cabins ?? [];
+const facts = (d.meta_list ?? []).slice(0, 4);
+const TBC = 'Contact us for the best price'; // Hiện khi cabin chưa có price
+---
+<Layout title={d.title} description={d.productSubtitle} headerType="subpage" whatsappMessage={`Hi! I'm interested in the ${d.productTitle}`}>
+  {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  <main class="cruise">
+    <div class="container">
+      <h1>{d.productTitle}</h1>
+      <p class="lead-text">{d.productSubtitle}</p>
+      <div class="c-gallery" tabindex="0" aria-label="Photos">
+        {hero.map(([src, alt], i) => <img src={src} alt={alt} loading={i ? 'lazy' : 'eager'} />)}
+      </div>
+
+      <div class="c-cols">
+        <div class="c-main">
+          <ul class="c-facts">
+            {facts.map((f) => <li><Icon name={f.icon} width="22" height="22" /><span>{f.text.replace(/^(Duration|Location): /, '')}</span></li>)}
+          </ul>
+          <nav class="c-nav" aria-label="On this page">
+            <a href="#cabins">Cabins</a><a href="#included">Price includes</a><a href="#schedule">Schedule</a><a href="#transfer">Getting there</a><a href="#policies">Good to know</a>
+          </nav>
+
+          {cabins.length > 0 && (
+            <section id="cabins">
+              <h2>Choose your cabin</h2>
+              <div class="c-cabins">
+                {cabins.map((c, i) => (
+                  <label class="c-cabin">
+                    <input type="radio" name="cabin" value={c.name} data-price={c.price ?? TBC} data-unit={c.price ? d.priceUnit : ''} checked={i === 0} />
+                    {c.image ? <img src={pic(c.image)} alt={c.name} loading="lazy" /> : <span class="c-nophoto">Photo coming soon</span>}
+                    <span class="c-cabin-body">
+                      <strong>{c.name}</strong>
+                      <span>{c.size} · {c.bed}</span>
+                      <span>{c.sleeps}</span>
+                      {c.extra && <span class="c-soft">{c.extra}</span>}
+                    </span>
+                    <span class="c-cabin-side"><span class="c-cost"><b>{c.price ?? TBC}</b>{c.price && d.priceUnit && <small>{d.priceUnit}</small>}</span><span class="c-pick"></span></span>
+                  </label>
+                ))}
+              </div>
+              {(d.amenities ?? []).length > 0 && (
+                <div class="c-amen">
+                  <h3>In every cabin</h3>
+                  <ul>{(d.amenities ?? []).map((t) => <li><Icon name="fa6-solid:check" width="14" height="14" />{t}</li>)}</ul>
+                </div>
+              )}
+            </section>
+          )}
+
+          <section id="included">
+            <h2>What your price covers</h2>
+            <div class="c-inc">
+              <div><h3>Included</h3><ul>{(d.included ?? []).map((t) => <li><Icon name="fa6-solid:check" width="16" height="16" />{t}</li>)}</ul></div>
+              <div class="c-no"><h3>You pay separately</h3><ul>{(d.notIncluded ?? []).map((t) => <li><Icon name="fa6-solid:plus" width="16" height="16" />{t}</li>)}</ul></div>
+            </div>
+          </section>
+
+          <section id="schedule">
+            <h2>Hour by hour</h2>
+            <div class="c-days">
+              {(d.days ?? []).map((day) => (
+                <div>
+                  <h3>{day.title}</h3>
+                  {day.meals && <p class="c-soft">Meals: {day.meals}</p>}
+                  <ol>{day.stops.map((s) => <li><time>{s.time}</time><div><strong>{s.title}</strong>{s.desc && <span>{s.desc}</span>}</div></li>)}</ol>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section id="transfer">
+            <h2>Getting there from Hanoi</h2>
+            <p>The drive to Tuan Chau port takes about 2.5 hours on the highway.</p>
+            <div class="c-three">{(d.transfers ?? []).map((t) => <div><Icon name={t.icon} width="28" height="28" /><h3>{t.title}</h3><p>{t.desc}</p></div>)}</div>
+          </section>
+        </div>
+
+        <aside class="c-book" id="book">
+          <form id="cruiseForm" data-tour={d.productTitle} data-wa={whatsappLink('x')}>
+            <p class="c-price"><b id="bkPrice">{cabins[0]?.price ?? TBC}</b> <span id="bkUnit">{cabins[0]?.price ? d.priceUnit : ''}</span></p>
+            <label for="bkCabin">Cabin</label>
+            <select id="bkCabin">{cabins.map((c) => <option>{c.name}</option>)}</select>
+            <label for="bkDate">Boarding date</label>
+            <input id="bkDate" type="date" />
+            <div class="c-two">
+              <div><label for="bkAdults">Adults</label><select id="bkAdults">{[1, 2, 3, 4, 5, 6].map((n) => <option selected={n === 2}>{n}</option>)}</select></div>
+              <div><label for="bkKids">Children</label><select id="bkKids">{[0, 1, 2, 3, 4].map((n) => <option>{n}</option>)}</select></div>
+            </div>
+            <label for="bkCar">Hanoi transfer</label>
+            <select id="bkCar"><option>Shared limousine van</option><option>Private car</option><option>No transfer needed</option></select>
+            <a id="bkSend" class="c-btn" href={whatsappLink(`Hi! I'm interested in the ${d.productTitle}`)} target="_blank" rel="noopener"><Icon name="fa6-brands:whatsapp" width="22" height="22" />Check availability</a>
+            <p class="c-soft">Opens WhatsApp with your details filled in. You don't pay anything at this step.</p>
+          </form>
+        </aside>
+      </div>
+    </div>
+
+    <section class="c-board">
+      <div class="container">
+        <h2>Life on board</h2>
+        <div class="c-story"><slot /></div>
+        <div class="c-four">{(d.onboard ?? []).map((o) => <figure><img src={pic(o.image)} alt={o.title} loading="lazy" /><figcaption><strong>{o.title}</strong>{o.desc}</figcaption></figure>)}</div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section id="policies">
+        <h2>Good to know before you book</h2>
+        <div class="c-pol">{(d.policies ?? []).map((p) => <div><Icon name={p.icon} width="26" height="26" /><div><h3>{p.title}</h3><p>{p.desc}</p></div></div>)}</div>
+      </section>
+      {(d.faqs ?? []).length > 0 && (
+        <section id="faqs">
+          <h2>Questions guests ask</h2>
+          {(d.faqs ?? []).map((f) => <details><summary>{f.question}<Icon name="fa6-solid:plus" width="14" height="14" /></summary><p>{f.answer}</p></details>)}
+        </section>
+      )}
+    </div>
+    <div class="c-sticky"><span><b id="stPrice">{cabins[0]?.price ?? TBC}</b><span id="stCabin">{cabins[0]?.name}</span></span><a class="c-btn" href="#book">Check dates</a></div>
+  </main>
+
+  <script>
+    const form = document.getElementById('cruiseForm');
+    const el = (id: string) => document.getElementById(id) as HTMLInputElement | HTMLSelectElement | null;
+    const radios = Array.from(document.querySelectorAll<HTMLInputElement>('input[name="cabin"]'));
+    const update = () => {
+      const r = radios.find((x) => x.checked);
+      const send = document.getElementById('bkSend') as HTMLAnchorElement | null;
+      if (!form || !r || !send) return;
+      const set = (id: string, t: string) => { const n = document.getElementById(id); if (n) n.textContent = t; };
+      set('bkPrice', r.dataset.price ?? ''); set('bkUnit', r.dataset.unit ?? ''); set('stPrice', r.dataset.price ?? ''); set('stCabin', r.value);
+      const cab = el('bkCabin'); if (cab) cab.value = r.value;
+      const url = new URL(form.dataset.wa ?? '');
+      url.searchParams.set('text', [
+        `Hi! I'd like to check availability for ${form.dataset.tour}.`,
+        `Cabin: ${r.value}${r.dataset.unit ? ` (${r.dataset.price} ${r.dataset.unit})` : ' (please send me your best price)'}`,
+        `Boarding date: ${el('bkDate')?.value || 'flexible'}`,
+        `Guests: ${el('bkAdults')?.value} adults, ${el('bkKids')?.value} children`,
+        `Hanoi transfer: ${el('bkCar')?.value}`,
+      ].join('\n'));
+      send.href = url.href;
+    };
+    radios.forEach((r) => r.addEventListener('change', update));
+    el('bkCabin')?.addEventListener('change', (e) => {
+      const v = (e.target as HTMLSelectElement).value;
+      radios.forEach((r) => { r.checked = r.value === v; });
+      update();
+    });
+    form?.addEventListener('change', update);
+    const date = el('bkDate');
+    if (date) { const n = new Date(); date.setAttribute('min', `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`); }
+    update();
+  </script>
+</Layout>

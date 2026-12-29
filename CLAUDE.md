@@ -58,6 +58,8 @@ src/styles/product-detail.css       → CSS trang sản phẩm
 | meta_list | danh sách `{ icon, text }` |
 | highlights | danh sách `{ title, icon, desc }` |
 | itinerary | danh sách `{ title, desc }` |
+| pageLayout | `cruise` → dùng `CruiseDetailLayout.astro`; để trống → layout chung |
+| priceUnit, amenities, cabins, included, notIncluded, days, transfers, onboard, policies | chỉ dùng cho cruise, xem mẫu `reverie-cruise-ha-long-bay.md` |
 
 ### Field của review
 
