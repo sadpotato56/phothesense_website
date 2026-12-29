@@ -102,6 +102,7 @@ Xong và đã merge → `[x]`.
 - [x] Gắn link Google Maps (5 sao) vào thông tin doanh nghiệp (JSON-LD `TravelAgency`: `sameAs`, `hasMap`)
 - [x] FAQ: khách muốn điểm nào thì báo khi đặt, không thì PhotheSense chọn và báo lại
 - [x] Coffee workshop: cập nhật FAQ hạt cà phê (Robusta, Fine Robusta Gia Lai), thêm FAQ cho khách không uống caffeine
+- [x] Coffee workshop: giá mới 6 loại ₫600,000, 4 loại ₫550,000 (trang sản phẩm, FAQ, bài blog chi phí)
 - [x] Coffee workshop: thêm bước cuối "Before You Go" vào The Journey (gửi công thức, host chỉ chỗ ăn uống, mua sắm)
 - [x] Gắn thêm 3 link Google Maps doanh nghiệp vào JSON-LD; bỏ 2 link địa chỉ quản lý nội bộ (`sXRYFJL1ow5iKJAP9`, `2HHHF8uHRDck6NEw5`) theo xác nhận của chủ dự án
 - [x] FAQ "Where is…?": thêm địa chỉ 2 điểm Coffee Workshop (76 Hàng Gai, Bich cafe 34 Cầu Đất) và 2 điểm Knife Workshop (232 Tổ 5 Đa Sỹ, 176 Tổ 2 Kiến Hưng)
@@ -115,7 +116,7 @@ Xong và đã merge → `[x]`.
 - [ ] Brainstorm thay đổi giao diện
 
 ## Giai đoạn 7 — Blog cà phê + WhatsApp + AI search
-Thông tin đã chốt: Coffee Workshop 2.5 giờ, ₫585,000, open bar (khách pha món gì cũng được).
+Thông tin đã chốt: Coffee Workshop 2.5 giờ, 6 loại ₫600,000 / 4 loại ₫550,000, open bar (khách pha món gì cũng được).
 Không có cà phê sữa chua (chỉ nhắc trong blog, ghi rõ "không có trong menu"). Không có ring workshop.
 - [x] Bước 1: Component `WhatsAppCTA` (link wa.me/84813301611 kèm tin nhắn soạn sẵn)
 - [x] Bước 2: Sửa thời lượng trang Coffee Workshop thành 2.5 giờ

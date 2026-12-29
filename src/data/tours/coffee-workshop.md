@@ -6,7 +6,7 @@ type: "workshop"      # Để lọc (workshop, city-tour, walking-tour)
 badge: "Best Seller"  # Nhãn dán trên ảnh
 productTitle: "Hanoi: Make 6 Iconic Coffees in a Heritage Home with Locals"
 productSubtitle: "Craft 6 iconic Vietnamese coffees inside our 100-year-old art-filled home. Learn time-tested family recipes and personalize each cup to your taste."
-price: "₫585,000"
+price: "₫600,000"
 galleryJsonPath: "/picture/coffee_workshop/gallery.json"
 calLink: "phothesense/coffeeworkshop"
 calNamespace: "coffeeworkshop"
@@ -21,6 +21,7 @@ meta_list:
   - { icon: "fa6-solid:language", text: "Instructor: English, Vietnamese" }
   - { icon: "fa6-solid:users-rectangle", text: "Intentionally small groups for close guidance" }
   - { icon: "fa6-solid:mug-hot", text: "Craft 6 iconic styles (Egg, Salt, Coconut & more)" }
+  - { icon: "fa6-solid:tag", text: "Per person: 6 coffees ₫600,000, or 4 coffees ₫550,000" }
   - { icon: "fa6-solid:receipt", text: "Includes full detailed recipes to take home and more" }
   - { icon: "fa6-solid:location-dot", text: "Local, charming Hanoi neighborhood setting" }
   - { icon: "fa6-solid:chalkboard-user", text: "Travel questions warmly welcomed by local elders" }
@@ -31,6 +32,8 @@ meta_list:
 faqs:
   - question: "Where is the coffee workshop?"
     answer: "We have two locations in Hanoi: Vietnamese Coffee Workshop - PTS, 76 P. Hàng Gai in Hanoi Old Quarter (Hoàn Kiếm), and Bich cafe, 34 P. Cầu Đất, Hồng Hà, Hà Nội. If you prefer one of them, tell us when you book. Otherwise, we choose the location and let you know."
+  - question: "How much does the workshop cost?"
+    answer: "Make 6 coffees for ₫600,000 per person, or 4 coffees for ₫550,000 per person. Tell us which one you want when you book."
   - question: "Is food included?"
     answer: "Yes. A seasonal Hanoi snack is paired with the coffees."
   - question: "What coffee beans do you use?"
