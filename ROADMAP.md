@@ -107,6 +107,8 @@ Xong và đã merge → `[x]`.
 - [x] Coffee workshop: thêm bước cuối "Before You Go" vào The Journey (gửi công thức, host chỉ chỗ ăn uống, mua sắm)
 - [x] Gắn thêm 3 link Google Maps doanh nghiệp vào JSON-LD; bỏ 2 link địa chỉ quản lý nội bộ (`sXRYFJL1ow5iKJAP9`, `2HHHF8uHRDck6NEw5`) theo xác nhận của chủ dự án
 - [x] FAQ "Where is…?": thêm địa chỉ 2 điểm Coffee Workshop (76 Hàng Gai, Bich cafe 34 Cầu Đất) và 2 điểm Knife Workshop (232 Tổ 5 Đa Sỹ, 176 Tổ 2 Kiến Hưng)
+- [x] Knife workshop: giá mới ₫1,200,000 (trang sản phẩm, JSON-LD, bài blog chi phí)
+- [ ] Trang chủ thẻ Knife Workshop và bài "4 Authentic Hanoi Experiences": chữ "From $42" viết cứng, chờ chủ dự án chốt giá USD
 - [ ] Gắn link Google Maps riêng cho từng địa điểm (chờ chủ dự án cho biết link nào là địa điểm nào)
 - [ ] Chủ dự án bổ sung câu trả lời FAQ còn thiếu (ghi `CẦN BỔ SUNG` trong từng file tour), ví dụ: cách đến làng Đa Sỹ, độ tuổi trẻ em
 - [ ] Gắn link tới `/workshops-in-hanoi` từ menu hoặc trang chủ (cần chốt vị trí)
